@@ -1,0 +1,18 @@
+Spark MLlib metrics:
+
+Model: LinearRegression
+RMSE = 30992.99
+MAE = 2454.17
+R2 = 0.003
+Training time = 6.16 s
+
+Model: RandomForestRegressor
+RMSE = 33245.92
+MAE = 1143.35
+R2 = -0.147
+Training time = 8.20 s
+
+Interpretation:
+LinearRegression gives the best RMSE.
+RandomForestRegressor gives the best MAE.
+The weak R2 values indicate that meter_reading is difficult to predict directly due to zeros and extreme peaks.

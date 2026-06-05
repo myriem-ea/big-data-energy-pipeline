@@ -1,0 +1,10 @@
+HDFS raw files verification:
+
+/user/bigdata_energy/raw/meter_readings/train.csv
+Size: 647.2 M
+
+/user/bigdata_energy/raw/building_metadata/building_metadata.csv
+Size: 44.5 K
+
+/user/bigdata_energy/raw/weather/weather_train.csv
+Size: 7.1 M

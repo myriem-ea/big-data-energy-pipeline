@@ -1,0 +1,36 @@
+Hive validation results:
+
+Database:
+energy_project
+
+External tables:
+- ext_meter_readings
+- ext_building_metadata
+- ext_weather
+
+Managed tables:
+- energy_consumption_parquet
+- energy_consumption_validated
+
+Partition:
+energy_consumption_parquet:
+year=2016/month=1
+
+Rows:
+energy_consumption_parquet: 1,708,850
+energy_consumption_validated: 1,699,418
+
+Views:
+- v_consumption_by_building
+- v_consumption_by_primary_use
+- v_hourly_consumption
+- v_peak_consumption
+
+Materialized view:
+- mv_monthly_consumption_by_use
+
+Constraints:
+- NOT NULL on building_id, site_id, meter, reading_timestamp, meter_reading
+- CHECK meter_reading >= 0
+- CHECK square_feet > 0
+- CHECK month BETWEEN 1 AND 12

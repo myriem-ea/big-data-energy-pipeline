@@ -1,0 +1,14 @@
+Spark persist benchmark:
+
+Storage level:
+MEMORY_AND_DISK
+
+Observed execution times:
+- Without cache: 26.03 s
+- Persist materialization: 19.95 s
+- First action with persist: 20.01 s
+- Second action with persist: 4.75 s
+
+Interpretation:
+Persist avoids recomputing Spark transformations during repeated actions.
+MEMORY_AND_DISK was selected because the HDP sandbox has limited memory.
